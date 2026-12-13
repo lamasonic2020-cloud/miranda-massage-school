@@ -434,7 +434,7 @@ dialog::backdrop{background:rgba(29,24,20,.55);backdrop-filter:blur(4px)}
         <h2>聯絡我們</h2>
         <p class="lead">購買前後有任何問題，都歡迎來信或加入官方 LINE。我們會在一到兩個工作天內回覆。</p>
         <div class="cta-row" style="margin-top:30px">
-          <a class="btn" data-link="line" href="#">加入官方 LINE</a>
+          <a class="btn" data-link="line" href="#">加 LINE 聯絡</a>
           <a class="btn ghost" data-link="ig" href="#">Instagram</a>
         </div>
       </div>
@@ -442,6 +442,7 @@ dialog::backdrop{background:rgba(29,24,20,.55);backdrop-filter:blur(4px)}
         <dt>商店名稱</dt><dd>Miranda's Massage School</dd>
         <dt>公司名稱</dt><dd data-shop="company"></dd>
         <dt>統一編號</dt><dd data-shop="taxId"></dd>
+        <dt>LINE</dt><dd><a href="https://line.me/ti/p/~marlboro700216" target="_blank" rel="noopener">marlboro700216</a></dd>
         <dt>服務時間</dt><dd data-shop="hours"></dd>
       </dl>
     </div>
@@ -480,7 +481,7 @@ const CONFIG = {
   workshop: 10000, workshopMember: 5000,
   // 商店資訊：藍新審核會看，留空會顯示【待補】
   shop: { company: "米蘭達顧問工作室", taxId: "92753688", owner: "", phone: "", email: "", address: "", hours: "週一至週五 10:00–18:00（台灣時間）" },
-  links: { line: "", ig: "" },
+  links: { line: "https://line.me/ti/p/~marlboro700216", ig: "" },
 };
 const nt = n => n.toLocaleString("en-US");
 let PLANS = {};
