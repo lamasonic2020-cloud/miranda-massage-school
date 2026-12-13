@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>訂單結果｜Miranda's Massage School</title>
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@900&family=Noto+Sans+TC:wght@400;500&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{min-height:100vh;display:grid;place-items:center;padding:32px 20px;background:linear-gradient(180deg,#f3eadc,#fffdf9);color:#1d1814;font-family:"Noto Sans TC",system-ui,sans-serif;line-height:1.9;letter-spacing:.02em}
+.card{background:#fff;border:1px solid #e7dccd;border-radius:24px;max-width:520px;width:100%;padding:48px 36px;text-align:center;box-shadow:0 40px 80px -50px rgba(74,47,31,.5)}
+img{height:86px;margin:0 auto 22px;display:block}
+h1{font-family:"Noto Serif TC",serif;font-size:28px;line-height:1.4;margin-bottom:14px}
+p{color:#5a4d43;font-size:15.5px}
+.no{display:inline-block;margin:20px 0 6px;background:#f7f1e8;border-radius:10px;padding:8px 16px;font-size:14px;color:#6b4630;letter-spacing:.06em}
+.no:empty{display:none}
+a.btn{display:inline-block;margin-top:26px;background:#2f5a3c;color:#fff;text-decoration:none;border-radius:999px;padding:14px 30px;font-size:15px;letter-spacing:.12em}
+</style>
+</head>
+<body>
+<div class="card">
+  <img src="assets/logo-face.png" alt="Miranda's Method">
+  <h1 id="t">訂單處理中</h1>
+  <p id="d">請稍候。</p>
+  <div class="no" id="no"></div>
+  <div><a class="btn" href="index.html" id="b">回到首頁</a></div>
+</div>
+<script>
+const q = new URLSearchParams(location.search), s = q.get("s"), no = (q.get("no") || "").replace(/[^\w]/g, "");
+const M = {
+  ok:   ["付款成功，謝謝你", "開通信會在 24 小時內寄到你填寫的 Email，請依信中連結進入 Skool 線上教室。沒收到的話請先看一下垃圾信件匣，或直接聯絡我們。"],
+  wait: ["已收到你的訂單", "請在期限內依藍新金流提供的資訊完成繳費。款項入帳後，開通信會在 24 小時內寄到你的 Email。"],
+  fail: ["付款沒有完成", "這筆交易沒有成功，你的卡片不會被扣款。可以回到首頁重新操作，或聯絡我們協助處理。"],
+};
+const m = M[s] || M.fail;
+document.getElementById("t").textContent = m[0];
+document.getElementById("d").textContent = m[1];
+if (no) document.getElementById("no").textContent = "訂單編號 " + no;
+if (s === "fail" || !M[s]) { const b = document.getElementById("b"); b.textContent = "回到方案頁"; b.href = "index.html#plans"; }
+</script>
+</body>
+</html>

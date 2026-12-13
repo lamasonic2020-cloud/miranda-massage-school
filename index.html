@@ -1,0 +1,546 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Miranda's Massage School｜Miranda's Method™ 專業手技線上學院</title>
+<meta name="description" content="Miranda's Massage School 官方網站。給按摩師、美體師、身體工作者的專業手技線上課程：胸廓體態系統、俄羅斯臉部筋膜塑形、基礎手技。">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Noto+Serif+TC:wght@400;500;700;900&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* 需要改的資料（價格、結帳連結、商店資訊）集中在最下方 <script> 的 CONFIG */
+:root{
+  --bg:#fffdf9; --paper:#f7f1e8; --champagne:#f3eadc;
+  --ink:#1d1814; --soft:#5a4d43; --mute:#8d7f73;
+  --coffee:#6b4630; --latte:#b8906c; --line:#e7dccd;
+  --green:#2f5a3c; --green-deep:#1f3f29;
+  --gold:linear-gradient(175deg,#d7b57c 0%,#a57d45 55%,#7d5a2c 100%);
+  --ease:cubic-bezier(.22,1,.36,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{background:var(--bg);color:var(--ink);font-family:"Noto Serif TC","Source Han Serif TC",serif;font-size:17px;line-height:1.9;letter-spacing:.02em;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+.sans{font-family:"Noto Sans TC",system-ui,sans-serif}
+.en{font-family:"Cormorant Garamond",serif;letter-spacing:.04em}
+.wrap{max-width:1160px;margin:0 auto;padding:0 28px}
+.narrow{max-width:780px;margin:0 auto;padding:0 28px}
+section{padding:110px 0;position:relative}
+.eyebrow{font-family:"Cormorant Garamond",serif;font-size:15px;letter-spacing:.34em;text-transform:uppercase;color:var(--latte);display:flex;align-items:center;gap:14px;margin-bottom:18px}
+.eyebrow::before{content:"";width:34px;height:1px;background:var(--latte)}
+.center .eyebrow{justify-content:center}.center .eyebrow::after{content:"";width:34px;height:1px;background:var(--latte)}
+.center{text-align:center}
+h1,h2,h3{font-weight:900;line-height:1.35}
+h2{font-size:clamp(28px,4vw,44px);margin-bottom:22px}
+h3{font-size:21px}
+.gold{background:var(--gold);-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{color:var(--soft);font-size:18px;max-width:640px}
+.center .lead{margin:0 auto}
+.todo{background:#fff3c4;border-bottom:1px dashed #c79a1e;color:#6b4e00;padding:0 .25em;border-radius:3px;font-family:"Noto Sans TC",sans-serif;font-size:.92em}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;font-family:"Noto Sans TC",sans-serif;font-weight:500;font-size:15px;letter-spacing:.12em;padding:16px 30px;border-radius:999px;border:1px solid var(--green);background:var(--green);color:#fff;cursor:pointer;transition:transform .35s var(--ease),background .25s,box-shadow .35s}
+.btn:hover{background:var(--green-deep);transform:translateY(-2px);box-shadow:0 14px 28px -14px rgba(31,63,41,.7)}
+.btn.ghost{background:transparent;color:var(--green)}
+.btn.ghost:hover{background:var(--green);color:#fff}
+.btn.sm{padding:11px 22px;font-size:14px}
+.btn.block{width:100%}
+
+/* nav */
+.nav{position:sticky;top:0;z-index:50;background:rgba(255,253,249,.88);backdrop-filter:saturate(1.4) blur(14px);border-bottom:1px solid transparent;transition:border-color .3s}
+.nav.scrolled{border-color:var(--line)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:74px}
+.brand{display:flex;align-items:center;gap:12px}
+.brand img{height:46px;width:auto}
+.brand span{font-family:"Cormorant Garamond",serif;font-size:21px;font-weight:600;letter-spacing:.08em;color:var(--green);line-height:1.1}
+.brand small{display:block;font-size:10.5px;letter-spacing:.3em;color:var(--mute);font-weight:400}
+.links{display:flex;align-items:center;gap:30px;font-family:"Noto Sans TC",sans-serif;font-size:14.5px;letter-spacing:.1em;color:var(--soft)}
+.links a:not(.btn){position:relative;padding:6px 0}
+.links a:not(.btn)::after{content:"";position:absolute;left:0;right:0;bottom:0;height:1px;background:var(--green);transform:scaleX(0);transform-origin:0 50%;transition:transform .35s var(--ease)}
+.links a:not(.btn):hover{color:var(--green)}.links a:not(.btn):hover::after{transform:scaleX(1)}
+.burger{display:none;background:none;border:0;width:44px;height:44px;cursor:pointer}
+.burger i{display:block;width:22px;height:1.5px;background:var(--ink);margin:6px auto;transition:.3s}
+
+/* hero */
+.hero{padding:70px 0 100px;background:radial-gradient(70% 70% at 88% 18%,#fbf5ea 0%,transparent 70%),linear-gradient(180deg,var(--champagne) 0%,var(--bg) 100%);overflow:hidden}
+.hero svg.swirl{position:absolute;left:-5%;right:-5%;bottom:-40px;width:110%;height:60%;opacity:.5;pointer-events:none}
+.hero svg.swirl path{fill:none;stroke:#d9c29c;stroke-width:1}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:60px;align-items:center;position:relative}
+.hero h1{font-size:clamp(38px,5.6vw,68px);line-height:1.25;margin-bottom:26px}
+.hero .tag{font-family:"Cormorant Garamond",serif;font-style:italic;font-size:24px;color:var(--latte);margin-bottom:10px}
+.hero p.lead{margin-bottom:38px}
+.cta-row{display:flex;gap:14px;flex-wrap:wrap}
+.hero-photo{position:relative;justify-self:end;width:min(100%,440px)}
+.hero-photo .arch{border-radius:999px 999px 22px 22px;overflow:hidden;aspect-ratio:3/4.1;border:7px solid #fff;box-shadow:0 40px 80px -40px rgba(74,47,31,.6)}
+.hero-photo .arch img{width:100%;height:100%;object-fit:cover;object-position:50% 20%}
+.hero-photo .seal{position:absolute;left:-46px;bottom:38px;background:#fff;border-radius:50%;width:132px;height:132px;display:grid;place-items:center;box-shadow:0 20px 40px -20px rgba(74,47,31,.5)}
+.hero-photo .seal img{width:74px}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);margin-top:80px;border-top:1px solid var(--line);position:relative}
+.stats div{padding:26px 10px 0;text-align:center;border-left:1px solid var(--line)}
+.stats div:first-child{border-left:0}
+.stats b{display:block;font-family:"Cormorant Garamond",serif;font-size:40px;font-weight:500;color:var(--coffee);line-height:1.1}
+.stats span{font-family:"Noto Sans TC",sans-serif;font-size:13.5px;color:var(--mute);letter-spacing:.12em}
+
+/* about */
+.about-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:72px;align-items:center}
+.about-photo{position:relative}
+.about-photo img{border-radius:22px;aspect-ratio:4/5;object-fit:cover;object-position:50% 15%;width:100%}
+.about-photo::before{content:"";position:absolute;inset:22px -22px -22px 22px;border:1px solid var(--latte);border-radius:22px;z-index:-1}
+.about p+p{margin-top:1.1em}
+.about p{color:var(--soft)}
+.sign{font-family:"Cormorant Garamond",serif;font-style:italic;font-size:30px;color:var(--green);margin-top:26px}
+.pillars{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:20px;overflow:hidden;margin-top:70px}
+.pillars div{background:var(--bg);padding:38px 32px}
+.pillars .n{font-family:"Cormorant Garamond",serif;font-size:34px;color:var(--latte);line-height:1}
+.pillars h3{margin:12px 0 8px}
+.pillars p{font-size:15.5px;color:var(--soft);line-height:1.8}
+
+/* courses */
+.paper{background:var(--paper)}
+.course-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;margin-top:56px}
+.course{background:#fff;border-radius:20px;overflow:hidden;border:1px solid var(--line);display:flex;flex-direction:column;transition:transform .5s var(--ease),box-shadow .5s var(--ease)}
+.course:hover{transform:translateY(-6px);box-shadow:0 34px 60px -40px rgba(74,47,31,.55)}
+.course .cv{aspect-ratio:730/376;overflow:hidden;background:var(--champagne)}
+.course .cv img{width:100%;height:100%;object-fit:cover;transition:transform 1s var(--ease)}
+.course:hover .cv img{transform:scale(1.05)}
+.course .bd{padding:26px 26px 28px;display:flex;flex-direction:column;flex:1}
+.course .by{font-family:"Noto Sans TC",sans-serif;font-size:12.5px;letter-spacing:.2em;color:var(--latte);margin-bottom:6px}
+.course p{font-size:15px;color:var(--soft);line-height:1.8;margin:8px 0 18px}
+.course ul{list-style:none;font-family:"Noto Sans TC",sans-serif;font-size:14px;color:var(--soft);margin-bottom:20px}
+.course li{padding-left:20px;position:relative;line-height:2}
+.course li::before{content:"";position:absolute;left:2px;top:.85em;width:7px;height:7px;border-radius:50%;border:1px solid var(--green)}
+.course .ft{margin-top:auto;font-family:"Noto Sans TC",sans-serif;font-size:13px;color:var(--mute);border-top:1px solid var(--line);padding-top:14px}
+
+.syl{max-width:900px;margin:50px auto 0;border-top:1px solid var(--line)}
+.syl .row{display:grid;grid-template-columns:64px 1fr auto;gap:22px;align-items:baseline;padding:26px 6px;border-bottom:1px solid var(--line)}
+.syl .n{font-family:"Cormorant Garamond",serif;font-size:30px;color:var(--latte);line-height:1}
+.syl h3{margin-bottom:4px}
+.syl p{font-size:15.5px;color:var(--soft);line-height:1.85}
+.syl .who{font-family:"Noto Sans TC",sans-serif;font-size:13px;letter-spacing:.14em;color:var(--green);white-space:nowrap}
+@media(max-width:640px){.syl .row{grid-template-columns:40px 1fr;gap:14px}.syl .who{grid-column:2}.syl .n{font-size:24px}}
+
+.skool{max-width:900px;margin:34px auto 0;border-radius:16px;overflow:hidden;border:1px solid var(--line);background:#f8f7f5;box-shadow:0 40px 70px -50px rgba(74,47,31,.55)}
+.skool .bar{display:flex;align-items:center;gap:7px;padding:12px 16px;background:#fff;border-bottom:1px solid var(--line)}
+.skool .bar i{width:11px;height:11px;border-radius:50%;background:#e3d6c4}
+.skool .bar span{font-size:12.5px;color:var(--mute);letter-spacing:.08em;margin-left:10px}
+.skool .scr{max-height:540px;overflow-y:auto;overscroll-behavior:contain}
+.skool .scr img{width:100%;height:auto}
+.skool figcaption{font-size:12.5px;color:var(--mute);text-align:center;padding:10px 16px;background:#fff;border-top:1px solid var(--line);letter-spacing:.06em}
+@media(max-width:640px){.skool .scr{max-height:380px}}
+
+/* pricing */
+.plans{display:grid;grid-template-columns:repeat(2,1fr);gap:28px;margin:56px auto 0;max-width:820px;align-items:stretch}
+.plan{border:1px solid var(--line);border-radius:22px;padding:38px 32px;background:#fff;display:flex;flex-direction:column;position:relative}
+.plan.best{background:var(--green-deep);color:#f3ebe1;border-color:var(--green-deep);box-shadow:0 40px 70px -40px rgba(31,63,41,.8)}
+.plan .badge{position:absolute;top:-14px;left:32px;background:var(--gold);color:#fff;font-family:"Noto Sans TC",sans-serif;font-size:12px;letter-spacing:.2em;padding:5px 14px;border-radius:999px}
+.plan .nm{font-family:"Cormorant Garamond",serif;letter-spacing:.3em;font-size:14px;text-transform:uppercase;color:var(--latte)}
+.plan h3{font-size:24px;margin:4px 0 16px}
+.plan .price{font-family:"Cormorant Garamond",serif;font-size:50px;font-weight:500;line-height:1.1}
+.plan .price small{font-family:"Noto Sans TC",sans-serif;font-size:14px;letter-spacing:.1em;opacity:.7;margin-left:4px}
+.plan .note{font-family:"Noto Sans TC",sans-serif;font-size:13px;opacity:.7;margin:6px 0 22px;min-height:1.9em}
+.plan ul{list-style:none;font-family:"Noto Sans TC",sans-serif;font-size:14.5px;margin-bottom:30px;flex:1}
+.plan li{padding:9px 0 9px 26px;border-top:1px solid rgba(184,144,108,.28);position:relative;line-height:1.7}
+.plan li::before{content:"";position:absolute;left:3px;top:17px;width:11px;height:6px;border-left:1.5px solid var(--latte);border-bottom:1.5px solid var(--latte);transform:rotate(-45deg)}
+.plan.best .btn{background:#fff;color:var(--green-deep);border-color:#fff}
+.plan.best .btn:hover{background:var(--champagne)}
+.pay-row{display:flex;flex-wrap:wrap;justify-content:center;gap:10px 12px;margin-top:38px;font-family:"Noto Sans TC",sans-serif;font-size:13px;color:var(--soft)}
+.pay-row span{border:1px solid var(--line);background:#fff;border-radius:999px;padding:6px 16px}
+.pay-row em{font-style:normal;color:var(--mute);align-self:center}
+
+/* teachers */
+.teachers{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:56px}
+.teacher{display:grid;grid-template-columns:190px 1fr;gap:28px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:22px;padding:26px}
+.teacher img{width:190px;height:240px;object-fit:cover;object-position:50% 15%;border-radius:999px 999px 14px 14px}
+.teacher .role{font-family:"Noto Sans TC",sans-serif;font-size:12.5px;letter-spacing:.2em;color:var(--latte)}
+.teacher h3{font-family:"Cormorant Garamond",serif;font-size:36px;font-weight:500;line-height:1.2;margin:2px 0 10px}
+.teacher li{font-family:"Noto Sans TC",sans-serif;font-size:14.5px;color:var(--soft);list-style:none;line-height:1.9}
+
+/* voices */
+.dark{background:var(--ink);color:#f3ebe1}
+.dark h2{color:#fff}
+.voices{columns:3;column-gap:22px;margin-top:56px}
+.voices figure{break-inside:avoid;margin:0 0 22px;border-radius:16px;overflow:hidden;border:1px solid rgba(233,201,164,.25);background:#111}
+.voices img{width:100%;height:auto}
+
+/* buy info */
+.info{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:56px}
+.info div{border-top:2px solid var(--green);padding-top:22px}
+.info h3{margin-bottom:10px}
+.info p{font-family:"Noto Sans TC",sans-serif;font-size:14.5px;color:var(--soft);line-height:1.9}
+.info a{color:var(--green);border-bottom:1px solid currentColor}
+
+/* faq */
+.faq{margin-top:40px;border-top:1px solid var(--line)}
+.faq details{border-bottom:1px solid var(--line)}
+.faq summary{list-style:none;cursor:pointer;padding:24px 44px 24px 0;font-weight:700;font-size:18px;position:relative}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";position:absolute;right:6px;top:18px;font-family:"Cormorant Garamond",serif;font-size:30px;color:var(--latte);transition:transform .35s var(--ease)}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq p{padding:0 0 26px;color:var(--soft);font-size:16px}
+
+/* contact + footer */
+.contact{background:var(--champagne)}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:start}
+.contact dl{font-family:"Noto Sans TC",sans-serif;font-size:15px;display:grid;grid-template-columns:110px 1fr;row-gap:14px;background:#fff;border-radius:20px;padding:34px;border:1px solid var(--line)}
+.contact dt{color:var(--mute);letter-spacing:.1em}
+footer{background:var(--ink);color:#bfb1a3;font-family:"Noto Sans TC",sans-serif;font-size:13.5px;padding:60px 0 40px}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:40px;padding-bottom:36px;border-bottom:1px solid rgba(255,255,255,.12)}
+footer h4{font-family:"Cormorant Garamond",serif;font-weight:500;letter-spacing:.24em;font-size:15px;color:#e9c9a4;margin-bottom:14px;text-transform:uppercase}
+footer li{list-style:none;line-height:2.2}
+footer a:hover{color:#fff}
+footer .fb{font-family:"Cormorant Garamond",serif;font-size:24px;color:#fff;letter-spacing:.08em}
+.legal{padding-top:26px;font-size:12.5px;line-height:1.9;color:#8d7f73}
+
+/* checkout dialog */
+dialog{border:0;border-radius:22px;padding:0;max-width:440px;width:calc(100% - 32px);margin:auto;box-shadow:0 60px 120px -30px rgba(0,0,0,.5);color:var(--ink)}
+dialog::backdrop{background:rgba(29,24,20,.55);backdrop-filter:blur(4px)}
+.co{padding:34px 32px 30px;font-family:"Noto Sans TC",sans-serif}
+.co h3{font-family:"Noto Serif TC",serif;font-size:22px;margin-bottom:4px}
+.co .sum{display:flex;justify-content:space-between;align-items:baseline;background:var(--paper);border-radius:14px;padding:16px 18px;margin:18px 0;font-size:15px}
+.co .sum b{font-family:"Cormorant Garamond",serif;font-size:28px;font-weight:600;color:var(--coffee)}
+.co label{display:block;font-size:13px;color:var(--mute);letter-spacing:.1em;margin:12px 0 4px}
+.co input[type=text],.co input[type=email],.co input[type=tel]{width:100%;border:1px solid var(--line);border-radius:10px;padding:12px 14px;font:inherit;font-size:15px}
+.co input:focus{outline:2px solid var(--green);outline-offset:1px}
+.co .agree{display:flex;gap:10px;font-size:13px;color:var(--soft);line-height:1.7;margin:18px 0}
+.co .agree a{color:var(--green);border-bottom:1px solid}
+.co .hint{font-size:12px;color:var(--mute);text-align:center;margin-top:12px;line-height:1.7}
+.co .x{position:absolute;right:14px;top:10px;background:none;border:0;font-size:26px;color:var(--mute);cursor:pointer;width:40px;height:40px}
+
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .9s var(--ease),transform .9s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+
+@media(max-width:960px){
+  section{padding:76px 0}
+  .links{position:fixed;inset:74px 0 auto 0;background:var(--bg);flex-direction:column;gap:0;padding:10px 28px 26px;border-bottom:1px solid var(--line);display:none}
+  .links.open{display:flex}
+  .links a:not(.btn){width:100%;padding:14px 0;border-bottom:1px solid var(--line)}
+  .links .btn{margin-top:18px;width:100%}
+  .burger{display:block}
+  .hero{padding-top:44px}
+  .hero-grid,.about-grid,.contact-grid{grid-template-columns:1fr;gap:44px}
+  .hero-photo{justify-self:center;width:min(78%,360px)}
+  .hero-photo .seal{left:-28px;width:104px;height:104px}.hero-photo .seal img{width:58px}
+  .stats{grid-template-columns:1fr 1fr;margin-top:56px}
+  .stats div:nth-child(3){border-left:0}
+  .stats div{padding-bottom:10px}
+  .course-grid,.plans,.info,.pillars,.teachers{grid-template-columns:1fr}
+  .voices{columns:2}
+  .about-photo::before{inset:14px -12px -14px 14px}
+  .foot-grid{grid-template-columns:1fr}
+}
+@media(max-width:520px){
+  .voices{columns:1}
+  .wrap,.narrow{padding:0 20px}
+  .teacher{grid-template-columns:1fr;text-align:center}
+  .teacher img{margin:0 auto}
+  .contact dl{grid-template-columns:1fr;row-gap:2px;padding:26px}
+  .contact dd{margin-bottom:12px}
+  .brand small{display:none}
+}
+</style>
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <div class="wrap">
+    <a class="brand" href="#top"><img src="assets/logo-face.png" alt="Miranda's Method"><span>Miranda's Massage School<small>HANDS OF IMPACT™</small></span></a>
+    <nav class="links" id="links">
+      <a href="#about">關於</a>
+      <a href="#courses">課程</a>
+      <a href="#plans">方案與價格</a>
+      <a href="#teachers">師資</a>
+      <a href="#faq">常見問題</a>
+      <a href="#contact">聯絡我們</a>
+      <a class="btn sm" href="#plans">立即加入</a>
+    </nav>
+    <button class="burger" id="burger" aria-label="選單"><i></i><i></i><i></i></button>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero">
+  <svg class="swirl" viewBox="0 0 1200 400" preserveAspectRatio="none" aria-hidden="true">
+    <path d="M0 300 C200 180 400 380 600 260 S1000 140 1200 250"/><path d="M0 320 C200 200 400 400 600 280 S1000 160 1200 270"/>
+    <path d="M0 340 C200 220 400 420 600 300 S1000 180 1200 290"/><path d="M0 360 C200 240 400 440 600 320 S1000 200 1200 310"/>
+  </svg>
+  <div class="wrap">
+    <div class="hero-grid">
+      <div>
+        <p class="tag">From Hands To Impact</p>
+        <h1>讓你的雙手，<br>成為你的<span class="gold">影響力</span></h1>
+        <p class="lead">Miranda's Massage School 是給按摩師、美體師與身體工作者的專業手技線上學院。有系統地學手法、學流程，也學怎麼把技術變成一門受人尊重的事業。</p>
+        <div class="cta-row">
+          <a class="btn" href="#plans">查看方案與價格</a>
+          <a class="btn ghost" href="#courses">瀏覽課程</a>
+        </div>
+      </div>
+      <div class="hero-photo">
+        <div class="arch"><img src="assets/m3.jpg" alt="Miranda 示範手技"></div>
+        <div class="seal"><img src="assets/logo-method.png" alt="Miranda's Method"></div>
+      </div>
+    </div>
+    <div class="stats sans">
+      <div><b>8</b><span>週胸廓手技系統</span></div>
+      <div><b>全部</b><span>課程一個訂閱看到飽</span></div>
+      <div><b>每月</b><span>直播解析與 Q&amp;A</span></div>
+      <div><b>1 對 1</b><span>練習片講師親自看</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="about" id="about">
+  <div class="wrap">
+    <div class="about-grid">
+      <div class="about-photo reveal"><img src="assets/m1.jpg" alt="Miranda"></div>
+      <div class="reveal">
+        <p class="eyebrow">About</p>
+        <h2>不是按得更用力，<br>是按得<span class="gold">更有道理</span></h2>
+        <p>很多按摩師年資很長，知道要怎麼按，卻講不出為什麼這樣按。客人當下放鬆，卻沒有記憶點，也不會為了這個多付錢。</p>
+        <p>Miranda 把自己多年的實務整理成 <b>Miranda's Method™</b>：輕柔、節奏慢、順序對。從發力、重心、角度到完整服務流程，一個單元一個單元拆開來教，每個單元都有作業與自我檢查清單。</p>
+        <p>我們相信，手技是一門可以被尊重、也值得好價格的專業。</p>
+        <p class="sign">Miranda</p>
+      </div>
+    </div>
+    <div class="pillars reveal">
+      <div><span class="n">01</span><h3>系統化的手技</h3><p>每一套手法都拆成單元，有影片、有逐字重點、有作業，照著順序就能學完。</p></div>
+      <div><span class="n">02</span><h3>看得到的回饋</h3><p>上傳練習片，講師親自看、親自改；每月直播帶大家一起解析細節。</p></div>
+      <div><span class="n">03</span><h3>用得出去的服務</h3><p>不只教手法，也教服務流程設計、定價與法規上的文案注意事項。</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="paper" id="courses">
+  <div class="wrap">
+    <div class="center reveal">
+      <p class="eyebrow">Courses</p>
+      <h2>訂閱後你會學到</h2>
+      <p class="lead">訂閱後可以看全部課程。所有課程皆為線上影音，在 Skool 線上教室觀看，手機、平板、電腦都可以。</p>
+    </div>
+    <div class="syl reveal">
+      <div class="row"><span class="n">01</span><div><h3>技術基礎：深層但不痛的「手感」</h3><p>從「盲推」「憑感覺」，走到「能感知」的階段。</p></div><span class="who">Miranda</span></div>
+      <div class="row"><span class="n">02</span><div><h3>身體使用法：發力、重心、角度、節奏</h3><p>學會用身體，而不是用手，來做深層。</p></div><span class="who">Miranda</span></div>
+      <div class="row"><span class="n">03</span><div><h3>基礎手技線上影音課程</h3><p>腹腔、肩頸、側躺等完整基礎手法。把基本功打穩，之後學什麼都快。</p></div><span class="who">Miranda</span></div>
+      <div class="row"><span class="n">04</span><div><h3>胸廓與體態系統、胸廓手技進階</h3><p>Miranda's Method™ 的胸廓手技。不需裸露胸部，也能放鬆整個胸腔；含 30 分與 60 分的服務流程設計、諮詢表與同意書範本。</p></div><span class="who">Miranda</span></div>
+      <div class="row"><span class="n">05</span><div><h3>俄羅斯臉部筋膜塑形手法</h3><p>不上油、不背穴位，一手固定一手拉開。從觀念、自我練習到客人全流程。</p></div><span class="who">客座講師 Anny</span></div>
+      <div class="row"><span class="n">06</span><div><h3>經營五力與金錢管理</h3><p>覺察力、專業力、執行力、AI 適應力、財務力，加上按摩師的金錢管理課。把技術變成一門做得久的事業。</p></div><span class="who">Miranda・Fiora</span></div>
+      <div class="row"><span class="n">07</span><div><h3>每月直播與練習片回饋</h3><p>每月直播解析課程細節並回答問題；上傳練習片，講師親自看、親自改。</p></div><span class="who">Miranda</span></div>
+      <div class="row"><span class="n">＋</span><div><h3>每月都有新課</h3><p>接下來會上架：基礎被動式伸展、大小眼按摩、高低眉按摩、美感諮詢課。訂閱期間新課直接看，不用加價。</p></div><span class="who"></span></div>
+    </div>
+    <p class="center sans reveal" style="font-size:14px;color:var(--mute);margin-top:34px">每個單元都有影片、作業與自我檢查清單。下面是 Skool 線上教室實際的樣子。</p>
+    <figure class="skool reveal">
+      <div class="bar"><i></i><i></i><i></i><span class="sans">Skool 線上教室・Miranda's Massage School</span></div>
+      <div class="scr" tabindex="0" aria-label="Skool 線上教室截圖，可上下捲動">
+        <img src="assets/sk1.jpg" alt="Skool 教室課程列表：技術基礎、身體使用法、覺察力、專業力、金錢管理課" loading="lazy">
+        <img src="assets/sk2.jpg" alt="Skool 教室課程列表：執行力、AI 適應力、基礎手技、財務力、胸廓與體態系統" loading="lazy">
+        <img src="assets/sk3.jpg" alt="Skool 教室課程列表：胸廓手技進階、俄羅斯臉部筋膜塑形手法與之後上架的課程" loading="lazy">
+      </div>
+      <figcaption class="sans">Skool 教室的實際畫面，可以上下捲動。課程會持續新增。</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section id="plans">
+  <div class="wrap">
+    <div class="center reveal">
+      <p class="eyebrow">Pricing</p>
+      <h2>方案與價格</h2>
+      <p class="lead">價格皆為新臺幣、含稅。付款完成後，系統會寄出開通信到你的 Email。</p>
+    </div>
+    <div class="plans">
+      <div class="plan reveal">
+        <span class="nm">Premium</span><h3>月訂閱</h3>
+        <div class="price">NT$<span data-price="monthly"></span><small>／月</small></div>
+        <p class="note">信用卡每月自動扣款，可隨時取消</p>
+        <ul><li>訂閱期間觀看全部線上課程</li><li>每月直播：細節解析＋Q&amp;A</li><li>練習片回饋</li><li>Skool 學員社群</li></ul>
+        <button class="btn ghost block" data-buy="monthly">訂閱月方案</button>
+      </div>
+      <div class="plan best reveal">
+        <span class="badge">最多人選</span>
+        <span class="nm">VIP</span><h3>年訂閱</h3>
+        <div class="price">NT$<span data-price="annual"></span><small>／年</small></div>
+        <p class="note">信用卡一次付清，或分 3／6／12 期</p>
+        <ul><li>一年內觀看全部線上課程</li><li>一年內所有新上架課程</li><li>每月直播與練習片回饋</li><li>實體團練課會員價</li><li>年度線下 Q&amp;A 工作坊</li></ul>
+        <button class="btn block" data-buy="annual">加入年訂閱</button>
+      </div>
+    </div>
+    <p class="center sans reveal" style="font-size:14px;color:var(--mute);margin-top:26px">實體手操團練課：一般價 NT$<span data-price="workshop"></span>／天，年訂閱會員價 NT$<span data-price="workshopMember"></span>／天，場次公布後開放報名。</p>
+    <div class="pay-row reveal"><em>付款方式</em><span>信用卡一次付清</span><span>信用卡分期</span><span>信用卡定期定額</span><em>由藍新金流 NewebPay 提供安全加密交易</em></div>
+  </div>
+</section>
+
+<section class="paper" id="teachers">
+  <div class="wrap">
+    <div class="center reveal"><p class="eyebrow">Instructors</p><h2>師資</h2></div>
+    <div class="teachers">
+      <div class="teacher reveal"><img src="assets/m2.jpg" alt="Miranda">
+        <div><span class="role">創辦人・主講師</span><h3>Miranda</h3>
+          <ul><li>Miranda's Massage School 創辦人</li><li>Miranda's Method™ Hands Of Impact™</li><li>專長：胸廓與體態、服務流程設計</li></ul></div></div>
+      <div class="teacher reveal"><img src="assets/anny.jpg" alt="Anny">
+        <div><span class="role">客座講師</span><h3>Anny</h3>
+          <ul><li>美容產業 17 年，店面經營與企業培訓</li><li>2026 亞洲按摩錦標賽 臉部及頭部冠軍</li><li>專長：俄羅斯臉部筋膜塑形</li></ul></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="dark">
+  <div class="wrap">
+    <div class="center reveal"><p class="eyebrow">Voices</p><h2>學員怎麼說</h2></div>
+    <div class="voices">
+      <figure class="reveal"><img src="assets/v5.jpg" alt="學員回饋截圖：看完影片後立刻用在客人身上" loading="lazy"></figure>
+      <figure class="reveal"><img src="assets/v6.jpg" alt="學員回饋截圖：手法很特別、很細膩" loading="lazy"></figure>
+      <figure class="reveal"><img src="assets/v1.jpg" alt="學員回饋截圖：限時動態分享" loading="lazy"></figure>
+      <figure class="reveal"><img src="assets/v2.jpg" alt="學員回饋截圖：每月直播的回饋" loading="lazy"></figure>
+      <figure class="reveal"><img src="assets/v7.jpg" alt="學員回饋截圖：客人都說很有感" loading="lazy"></figure>
+      <figure class="reveal"><img src="assets/v3.jpg" alt="學員回饋截圖：發力、重心、角度與節奏講得很詳細" loading="lazy"></figure>
+      <figure class="reveal"><img src="assets/v4.jpg" alt="學員回饋截圖：講解清楚、很細節" loading="lazy"></figure>
+    </div>
+    <p class="center sans" style="font-size:13px;color:#8d7f73;margin-top:30px;letter-spacing:.1em">以上為學員傳給 Miranda 的訊息與留言截圖</p>
+  </div>
+</section>
+
+<section id="buy">
+  <div class="wrap">
+    <div class="center reveal"><p class="eyebrow">How it works</p><h2>購買須知</h2></div>
+    <div class="info">
+      <div class="reveal"><h3>付款方式</h3><p>本站使用藍新金流 NewebPay，以信用卡付款。年訂閱可一次付清或分期，月訂閱以信用卡定期定額每月扣款。本站不會儲存你的卡號。</p></div>
+      <div class="reveal"><h3>課程交付</h3><p>本站販售的是線上影音課程，不會寄送實體商品。付款成功後 24 小時內，開通信會寄到你填寫的 Email，依信中連結即可進入 Skool 線上教室開始上課。</p></div>
+      <div class="reveal"><h3>退款與取消</h3><p>線上課程屬於數位內容，開通後即可觀看全部內容，依法不適用七天鑑賞期。尚未開通前可申請全額退款；月訂閱可隨時取消，下期不再扣款。詳見<a href="policy.html#refund">退換貨政策</a>。</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="paper" id="faq">
+  <div class="narrow">
+    <div class="center reveal"><p class="eyebrow">FAQ</p><h2>常見問題</h2></div>
+    <div class="faq reveal">
+      <details><summary>完全沒有基礎可以學嗎？</summary><p>課程主要設計給已經在執業的按摩師、美體師、美容師。沒有基礎的話，建議加入後先從「基礎手技線上影音課程」看起。</p></details>
+      <details><summary>付款後多久可以開始上課？</summary><p>信用卡付款成功後，開通信最晚會在 24 小時內寄到。沒收到信請先檢查垃圾信件匣，或直接聯絡客服。</p></details>
+      <details><summary>線上真的學得會手技嗎？</summary><p>影片拍得很細，每個單元都有作業和自我檢查清單。訂閱會員可以上傳練習片，講師會親自看、親自改；每月直播也會帶大家一起看片解析。</p></details>
+      <details><summary>月訂閱怎麼取消？</summary><p>來信或透過官方 LINE 告知即可，我們會在下一次扣款日前停止續訂。已扣款的當期費用不退還，當期結束前仍可繼續觀看。</p></details>
+      <details><summary>可以開發票或收據嗎？</summary><p><span class="todo">【待確認】開立電子發票／收據的方式</span></p></details>
+      <details><summary>課程內容可以用來幫客人做治療嗎？</summary><p>本課程為非醫療性質的專業手技教育，不涉及任何疾病的診斷、治療或矯正。學員執業時應遵守當地相關法規。</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <div class="contact-grid">
+      <div class="reveal">
+        <p class="eyebrow">Contact</p>
+        <h2>聯絡我們</h2>
+        <p class="lead">購買前後有任何問題，都歡迎來信或加入官方 LINE。我們會在一到兩個工作天內回覆。</p>
+        <div class="cta-row" style="margin-top:30px">
+          <a class="btn" data-link="line" href="#">加入官方 LINE</a>
+          <a class="btn ghost" data-link="ig" href="#">Instagram</a>
+        </div>
+      </div>
+      <dl class="reveal">
+        <dt>商店名稱</dt><dd>Miranda's Massage School</dd>
+        <dt>公司名稱</dt><dd data-shop="company"></dd>
+        <dt>統一編號</dt><dd data-shop="taxId"></dd>
+        <dt>服務時間</dt><dd data-shop="hours"></dd>
+      </dl>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div><p class="fb">Miranda's Massage School</p><p style="margin-top:8px">Miranda's Method™ ・ Hands Of Impact™<br>給身體工作者的專業手技線上學院</p></div>
+      <div><h4>Explore</h4><ul><li><a href="#about">關於我們</a></li><li><a href="#courses">線上課程</a></li><li><a href="#plans">方案與價格</a></li><li><a href="#contact">聯絡我們</a></li></ul></div>
+      <div><h4>Policy</h4><ul><li><a href="policy.html#terms">服務條款</a></li><li><a href="policy.html#privacy">隱私權政策</a></li><li><a href="policy.html#refund">退換貨政策</a></li><li><a href="#buy">付款與交付說明</a></li></ul></div>
+    </div>
+    <p class="legal">本課程為非醫療性質之專業手技教育，著重舒壓、身體觀察、體態線條美學與服務流程設計，不涉及任何疾病之診斷、治療、矯正或預防，亦不取代醫師、物理治療師之專業業務。<br>© <span id="yr"></span> Miranda's Massage School．<span data-shop="company"></span>．統一編號 <span data-shop="taxId"></span></p>
+  </div>
+</footer>
+
+<dialog id="co">
+  <form class="co" method="dialog" id="coForm">
+    <button class="x" value="cancel" aria-label="關閉" formnovalidate>×</button>
+    <h3>確認訂單</h3>
+    <div class="sum"><span id="coName"></span><b id="coPrice"></b></div>
+    <label for="f-name">姓名</label><input id="f-name" type="text" required autocomplete="name">
+    <label for="f-mail">Email（開通信會寄到這裡）</label><input id="f-mail" type="email" required autocomplete="email">
+    <label for="f-tel">手機</label><input id="f-tel" type="tel" required autocomplete="tel">
+    <label class="agree"><input type="checkbox" required><span>我已閱讀並同意<a href="policy.html#terms" target="_blank">服務條款</a>與<a href="policy.html#refund" target="_blank">退換貨政策</a>，並同意課程於付款後立即開通，了解數位內容開通後不適用七天鑑賞期。</span></label>
+    <button class="btn block" id="coGo">前往藍新金流付款</button>
+    <p class="hint" id="coHint">按下後會前往藍新金流的安全付款頁面</p>
+  </form>
+</dialog>
+
+<script>
+const CONFIG = {
+  // 方案價格在 plans.json（前端顯示跟後端收款共用同一份）
+  workshop: 10000, workshopMember: 5000,
+  // 商店資訊：藍新審核會看，留空會顯示【待補】
+  shop: { company: "米蘭達顧問工作室", taxId: "92753688", owner: "", phone: "", email: "", address: "", hours: "週一至週五 10:00–18:00（台灣時間）" },
+  links: { line: "", ig: "" },
+};
+const nt = n => n.toLocaleString("en-US");
+let PLANS = {};
+fetch("plans.json").then(r => r.json()).then(p => {
+  PLANS = p;
+  document.querySelectorAll("[data-price]").forEach(el => {
+    const k = el.dataset.price; el.textContent = nt(p[k] ? p[k].price : CONFIG[k]);
+  });
+});
+document.querySelectorAll("[data-shop]").forEach(el => {
+  const v = CONFIG.shop[el.dataset.shop];
+  if (v) el.textContent = v; else el.innerHTML = '<span class="todo">【待補】</span>';
+});
+document.querySelectorAll("[data-link]").forEach(a => { const u = CONFIG.links[a.dataset.link]; if (u) { a.href = u; a.target = "_blank"; a.rel = "noopener"; } });
+document.getElementById("yr").textContent = new Date().getFullYear();
+
+const co = document.getElementById("co"), coGo = document.getElementById("coGo"), coHint = document.getElementById("coHint");
+let buying = null;
+document.querySelectorAll("[data-buy]").forEach(b => b.addEventListener("click", () => {
+  const p = PLANS[b.dataset.buy]; if (!p) return;
+  buying = b.dataset.buy;
+  document.getElementById("coName").textContent = p.name;
+  document.getElementById("coPrice").textContent = "NT$" + nt(p.price);
+  coGo.disabled = false; coGo.textContent = "前往藍新金流付款";
+  coHint.textContent = "按下後會前往藍新金流的安全付款頁面"; coHint.style.color = "";
+  co.showModal();
+}));
+co.addEventListener("click", e => { if (e.target === co) co.close(); });
+document.getElementById("coForm").addEventListener("submit", async e => {
+  if (!e.submitter || e.submitter.id !== "coGo") return;
+  e.preventDefault();
+  coGo.disabled = true; coGo.textContent = "處理中…";
+  try {
+    const r = await fetch("/api/checkout", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({
+      plan: buying, agree: true,
+      name: document.getElementById("f-name").value, email: document.getElementById("f-mail").value, phone: document.getElementById("f-tel").value,
+    }) });
+    const d = await r.json().catch(() => ({}));
+    if (!r.ok || !d.action) throw new Error(d.error || "目前無法建立訂單，請稍後再試或聯絡我們");
+    const f = document.createElement("form"); f.method = "POST"; f.action = d.action;
+    for (const k in d.fields) { const i = document.createElement("input"); i.type = "hidden"; i.name = k; i.value = d.fields[k]; f.appendChild(i); }
+    document.body.appendChild(f); f.submit();
+  } catch (err) {
+    coGo.disabled = false; coGo.textContent = "前往藍新金流付款";
+    coHint.textContent = err.message; coHint.style.color = "#a33a2a";
+  }
+});
+
+const nav = document.getElementById("nav"), links = document.getElementById("links");
+addEventListener("scroll", () => nav.classList.toggle("scrolled", scrollY > 10), { passive: true });
+document.getElementById("burger").addEventListener("click", () => links.classList.toggle("open"));
+links.addEventListener("click", e => { if (e.target.tagName === "A") links.classList.remove("open"); });
+
+const io = new IntersectionObserver(es => es.forEach(en => {
+  if (!en.isIntersecting) return;
+  const sibs = [...en.target.parentElement.children].filter(c => c.classList.contains("reveal"));
+  en.target.style.transitionDelay = Math.min(sibs.indexOf(en.target), 5) * 80 + "ms";
+  en.target.classList.add("in"); io.unobserve(en.target);
+}), { threshold: .12 });
+document.querySelectorAll(".reveal").forEach(el => io.observe(el));
+</script>
+</body>
+</html>
