@@ -2,14 +2,14 @@
   "monthly": {
     "code": "M",
     "name": "月訂閱 Premium（每月扣款）",
-    "desc": "Miranda's Massage School 月訂閱 Premium",
+    "desc": "Mirandas Massage School 月訂閱 Premium",
     "price": 6500,
     "type": "period"
   },
   "annual": {
     "code": "A",
     "name": "年訂閱 VIP",
-    "desc": "Miranda's Massage School 年訂閱 VIP",
+    "desc": "Mirandas Massage School 年訂閱 VIP",
     "price": 65000,
     "type": "once",
     "installments": "3,6,12"
